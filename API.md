@@ -10,7 +10,7 @@
   { 
     "name": "Donats", 
     "price": 1000,
-    "author": "intey",
+    "author": 2,       // pk
     "private": true,   // default = false
     "participants": [  // default - empty array
       {"account": "intey", "parts": 1}, 
@@ -26,8 +26,8 @@
 
 ```js
 [
-  {"account": "intey", "parts": 1}, 
-  {"account": "andrey", "parts": 2}
+  {"account": 1, "parts": 1}, 
+  {"account": 2, "parts": 2}
 ]
 ```
 
