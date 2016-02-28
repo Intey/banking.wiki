@@ -47,4 +47,5 @@ class EventListView(generics.ListCreateAPIView):
 
 ## Links
 [DRF + Django-filters](http://www.django-rest-framework.org/api-guide/filtering/#djangofilterbackend)
+
 [django_filters](https://django-filter.readthedocs.org/en/latest/index.html)
