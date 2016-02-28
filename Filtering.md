@@ -1,5 +1,6 @@
-[DRF + Django-filters](http://www.django-rest-framework.org/api-guide/filtering/#djangofilterbackend)
-весьма простая тема. Опуская установку зависимостей и подключение всего этого, пример фильтрации событий:
+## Описание
+
+Опуская установку зависимостей и подключение всего этого, пример фильтрации событий:
 
 ```python
 class EventFilter(filters.FilterSet):
@@ -43,3 +44,7 @@ class EventListView(generics.ListCreateAPIView):
     author = django_filters.CharFilter(name='author__user__username')
     filter_fields = ['max_price', 'min_price', 'author']
 ```
+
+## Links
+[DRF + Django-filters](http://www.django-rest-framework.org/api-guide/filtering/#djangofilterbackend)
+[django_filters](https://django-filter.readthedocs.org/en/latest/index.html)
