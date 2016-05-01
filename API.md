@@ -1,17 +1,30 @@
 
 - [Events](#events)
+
 Действия: get, post, delete
 
-- [Event detail](#eventdetail)
+- [Event detail](#event-detail)
+
 Действия: get, patch, delete
 
 - [Participants](#participants)
+
 Действия: get, post, delete
+
+- [Participant detail](#participant-detail)
+
+Действия: get, patch, delete
 
 - [Users](#users)
+
 Действия: get, post, delete
 
+- [User detail](#user-detail)
+
+Действия: get, patch, delete
+
 - [Transactions](#transactions)
+
 Действия: get
 
 ###Events
@@ -202,6 +215,27 @@
     "last_name": "Nintendo",
     "is_superuser": false,
     "password": "123"
+}
+```
+
+###User detail 
+
+> `/api/users/:uid`
+
+Действия над данными пользователя
+
+####GET
+
+```js
+{
+    "rate": 1.0,
+    "user": {
+        "id": 1,
+        "username": "intey",
+        "first_name": "",
+        "last_name": "",
+        "is_superuser": true
+    }
 }
 ```
 
