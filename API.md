@@ -1,10 +1,10 @@
 > Note
 > Все пути указываю относительно "hostname:port/api/". 
 
-[Events](###Events)
-[Participants](###Participants)
-[Users](###Users)
-[Transactions](###Transactions)
+[Events](#Events)
+[Participants](#Participants)
+[Users](#Users)
+[Transactions](#Transactions)
 
 ###Events
 ####GET
