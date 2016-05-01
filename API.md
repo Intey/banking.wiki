@@ -55,16 +55,13 @@
         "account": 2, // pk
         "parts": 1
       }, 
-      {"account": 1, "parts": 2}
+      {
+        "account": 1,
+        "parts": 2
+      }
     ]
   }
-``` { 
-    "name": "Donats", 
-    "price": 1000,
-    "author": 2,       // pk
-    "private": true,   // default = false
-  }
-
+``` 
 
 ### Event detail
 
