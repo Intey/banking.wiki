@@ -12,7 +12,7 @@
 Действия: get, post, delete
 
 - [Transactions](#transactions)
-Действия: get, post, delete
+Действия: get
 
 ###Events
 Действия над событиями
@@ -20,7 +20,8 @@
 
 ####GET
 
-получение списка событий
+Получение списка событий
+
 ```js
  [
     {
@@ -44,6 +45,7 @@
 #### POST
 
 Добавление события со списком участников. 
+
 ```js
   { 
     "name": "Donats", 
@@ -68,12 +70,20 @@
 > `/api/events/:eid/`
 
 ####GET
-
-####DELETE 
+```js
+{
+    "id": 8,
+    "name": "Без названия",
+    "date": "2016-05-01",
+    "price": 3000.0,
+    "author": "intey",
+    "private": false
+}
+```
 
 ###Participants
 
-> events/:eid/participants
+> `/api/events/:eid/participants`
 
 Действия над списком участников в событии с id == eid
 
@@ -133,34 +143,130 @@
     "rate": 1,
     "is_superuser": false,
     "first_name": "",
-    "last_name": "",{
-    "id": 2,
-    "parts": 2,
-    "username": "Bobby",
-    "rate": 1,
-    "is_superuser": false,
-    "first_name": "",
     "last_name": "",
-    "url": "http://localhost:8000/users/2/"
-}
     "url": "http://localhost:8000/users/2/"
 }
 ```
 
-#### DELETE
-
-Удаление участника. Просто посылаем этот запрос на нужный ID и готово.
-
 ###Users
 
-> path: /api/users
+> `/api/users`
 
 ####GET
 
+Получение списка пользователей 
+```js
+[
+    {
+        "rate": 1.0,
+        "user": {
+            "id": 1,
+            "username": "intey",
+            "first_name": "",
+            "last_name": "",
+            "is_superuser": true
+        }
+    },
+    {
+        "rate": 1.0,
+        "user": {
+            "id": 2,
+            "username": "Bobby",
+            "first_name": "",
+            "last_name": "",
+            "is_superuser": false
+        }
+    },
+    {
+        "rate": 1.0,
+        "user": {
+            "id": 3,
+            "username": "Mag",
+            "first_name": "Maggy",
+            "last_name": "Clarnet",
+            "is_superuser": false
+        }
+    }
+]
+```
+
 ####POST
+
+Добавление пользователя в систему
+
+```js
+{
+    "rate": 1.0,
+    "username": "Somesa",
+    "first_name": "Sally",
+    "last_name": "Nintendo",
+    "is_superuser": false,
+    "password": "123"
+}
+```
 
 ###Transactions
 
-####GET
+> `/api/transactions/`
 
-####POST
+Чтение списка транзакций.
+
+####GET
+```js
+[
+    {
+        "summ": "-1500.0",
+        "parent": {},
+        "parts": 1.0,
+        "id": "1",
+        "event": {
+            "id": "Tea",
+            "name": "Tea",
+            "link": "/events/2"
+        },
+        "type": "Оплата",
+        "account": {
+            "id": "2",
+            "name": "Bobby",
+            "link": "/users/2"
+        },
+        "date": "2016-04-03"
+    },
+    {
+        "summ": "-1500.0",
+        "parent": {},
+        "parts": 1.0,
+        "id": "2",
+        "event": {
+            "id": "Tea",
+            "name": "Tea",
+            "link": "/events/2"
+        },
+        "type": "Оплата",
+        "account": {
+            "id": "3",
+            "name": "Mag",
+            "link": "/users/3"
+        },
+        "date": "2016-04-03"
+    },
+    {
+        "summ": "-1500.0",
+        "parent": {},
+        "parts": 2.0,
+        "id": "3",
+        "event": {
+            "id": "Tea",
+            "name": "Tea",
+            "link": "/events/2"
+        },
+        "type": "Оплата",
+        "account": {
+            "id": "5",
+            "name": "Glen",
+            "link": "/users/5"
+        },
+        "date": "2016-04-03"
+    }
+]
+```
