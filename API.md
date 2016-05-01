@@ -27,11 +27,11 @@
 
 Действия: get
 
-###Events
+## Events
 Действия над событиями
 > `/api/events/`
 
-####GET
+#### GET
 
 Получение списка событий
 
@@ -78,11 +78,11 @@
   }
 ``` 
 
-### Event detail
+## Event detail
 
 > `/api/events/:eid/`
 
-####GET
+#### GET
 ```js
 {
     "id": 8,
@@ -94,7 +94,7 @@
 }
 ```
 
-###Participants
+## Participants
 
 > `/api/events/:eid/participants`
 
@@ -138,7 +138,7 @@
 ]
 ```
 
-### Participant detail
+## Participant detail
 
 > `/api/events/:eid/participants/:pid`
 
@@ -161,11 +161,11 @@
 }
 ```
 
-###Users
+## Users
 
 > `/api/users`
 
-####GET
+#### GET
 
 Получение списка пользователей 
 ```js
@@ -203,7 +203,7 @@
 ]
 ```
 
-####POST
+#### POST
 
 Добавление пользователя в систему
 
@@ -218,13 +218,13 @@
 }
 ```
 
-###User detail 
+## User detail 
 
 > `/api/users/:uid`
 
 Действия над данными пользователя
 
-####GET
+#### GET
 
 ```js
 {
@@ -239,13 +239,13 @@
 }
 ```
 
-###Transactions
+## Transactions
 
 > `/api/transactions/`
 
 Чтение списка транзакций.
 
-####GET
+#### GET
 ```js
 [
     {
